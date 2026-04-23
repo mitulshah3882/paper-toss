@@ -1,0 +1,433 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B010000000000000000000AA /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F010000000000000000000AA /* AppDelegate.swift */; };
+		B020000000000000000000AA /* GameViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F020000000000000000000AA /* GameViewController.swift */; };
+		B030000000000000000000AA /* MenuScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = F030000000000000000000AA /* MenuScene.swift */; };
+		B040000000000000000000AA /* GameScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = F040000000000000000000AA /* GameScene.swift */; };
+		B050000000000000000000AA /* PaperBallNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = F050000000000000000000AA /* PaperBallNode.swift */; };
+		B060000000000000000000AA /* TrashCanNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = F060000000000000000000AA /* TrashCanNode.swift */; };
+		B070000000000000000000AA /* FanNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = F070000000000000000000AA /* FanNode.swift */; };
+		B080000000000000000000AA /* BackgroundNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = F080000000000000000000AA /* BackgroundNode.swift */; };
+		B090000000000000000000AA /* WindIndicatorNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = F090000000000000000000AA /* WindIndicatorNode.swift */; };
+		B100000000000000000000AA /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000000000000000000AA /* Theme.swift */; };
+		B110000000000000000000AA /* PhysicsCategories.swift in Sources */ = {isa = PBXBuildFile; fileRef = F110000000000000000000AA /* PhysicsCategories.swift */; };
+		B120000000000000000000AA /* WindController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F120000000000000000000AA /* WindController.swift */; };
+		B130000000000000000000AA /* FlickGestureHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = F130000000000000000000AA /* FlickGestureHandler.swift */; };
+		B140000000000000000000AA /* ScoreKeeper.swift in Sources */ = {isa = PBXBuildFile; fileRef = F140000000000000000000AA /* ScoreKeeper.swift */; };
+		B150000000000000000000AA /* DistanceTier.swift in Sources */ = {isa = PBXBuildFile; fileRef = F150000000000000000000AA /* DistanceTier.swift */; };
+		B160000000000000000000AA /* GameTuning.swift in Sources */ = {isa = PBXBuildFile; fileRef = F160000000000000000000AA /* GameTuning.swift */; };
+		B170000000000000000000AA /* SoundManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F170000000000000000000AA /* SoundManager.swift */; };
+		B190000000000000000000AA /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F190000000000000000000AA /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		EE00000000000000000000AA /* PaperToss.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PaperToss.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F010000000000000000000AA /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		F020000000000000000000AA /* GameViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameViewController.swift; sourceTree = "<group>"; };
+		F030000000000000000000AA /* MenuScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuScene.swift; sourceTree = "<group>"; };
+		F040000000000000000000AA /* GameScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameScene.swift; sourceTree = "<group>"; };
+		F050000000000000000000AA /* PaperBallNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaperBallNode.swift; sourceTree = "<group>"; };
+		F060000000000000000000AA /* TrashCanNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrashCanNode.swift; sourceTree = "<group>"; };
+		F070000000000000000000AA /* FanNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FanNode.swift; sourceTree = "<group>"; };
+		F080000000000000000000AA /* BackgroundNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackgroundNode.swift; sourceTree = "<group>"; };
+		F090000000000000000000AA /* WindIndicatorNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindIndicatorNode.swift; sourceTree = "<group>"; };
+		F100000000000000000000AA /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		F110000000000000000000AA /* PhysicsCategories.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhysicsCategories.swift; sourceTree = "<group>"; };
+		F120000000000000000000AA /* WindController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindController.swift; sourceTree = "<group>"; };
+		F130000000000000000000AA /* FlickGestureHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlickGestureHandler.swift; sourceTree = "<group>"; };
+		F140000000000000000000AA /* ScoreKeeper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreKeeper.swift; sourceTree = "<group>"; };
+		F150000000000000000000AA /* DistanceTier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DistanceTier.swift; sourceTree = "<group>"; };
+		F160000000000000000000AA /* GameTuning.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameTuning.swift; sourceTree = "<group>"; };
+		F170000000000000000000AA /* SoundManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundManager.swift; sourceTree = "<group>"; };
+		F180000000000000000000AA /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F190000000000000000000AA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7700000000000000000000FF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		BB00000000000000000000BB /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				G010000000000000000000FF /* PaperToss */,
+				CC00000000000000000000CC /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CC00000000000000000000CC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				EE00000000000000000000AA /* PaperToss.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		G010000000000000000000FF /* PaperToss */ = {
+			isa = PBXGroup;
+			children = (
+				G020000000000000000000FF /* App */,
+				G030000000000000000000FF /* Scenes */,
+				G040000000000000000000FF /* Nodes */,
+				G050000000000000000000FF /* Gameplay */,
+				G060000000000000000000FF /* Audio */,
+				F180000000000000000000AA /* Info.plist */,
+				F190000000000000000000AA /* Assets.xcassets */,
+			);
+			path = PaperToss;
+			sourceTree = "<group>";
+		};
+		G020000000000000000000FF /* App */ = {
+			isa = PBXGroup;
+			children = (
+				F010000000000000000000AA /* AppDelegate.swift */,
+				F020000000000000000000AA /* GameViewController.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		G030000000000000000000FF /* Scenes */ = {
+			isa = PBXGroup;
+			children = (
+				F030000000000000000000AA /* MenuScene.swift */,
+				F040000000000000000000AA /* GameScene.swift */,
+			);
+			path = Scenes;
+			sourceTree = "<group>";
+		};
+		G040000000000000000000FF /* Nodes */ = {
+			isa = PBXGroup;
+			children = (
+				F050000000000000000000AA /* PaperBallNode.swift */,
+				F060000000000000000000AA /* TrashCanNode.swift */,
+				F070000000000000000000AA /* FanNode.swift */,
+				F080000000000000000000AA /* BackgroundNode.swift */,
+				F090000000000000000000AA /* WindIndicatorNode.swift */,
+			);
+			path = Nodes;
+			sourceTree = "<group>";
+		};
+		G050000000000000000000FF /* Gameplay */ = {
+			isa = PBXGroup;
+			children = (
+				F100000000000000000000AA /* Theme.swift */,
+				F110000000000000000000AA /* PhysicsCategories.swift */,
+				F120000000000000000000AA /* WindController.swift */,
+				F130000000000000000000AA /* FlickGestureHandler.swift */,
+				F140000000000000000000AA /* ScoreKeeper.swift */,
+				F150000000000000000000AA /* DistanceTier.swift */,
+				F160000000000000000000AA /* GameTuning.swift */,
+			);
+			path = Gameplay;
+			sourceTree = "<group>";
+		};
+		G060000000000000000000FF /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				F170000000000000000000AA /* SoundManager.swift */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		DD00000000000000000000DD /* PaperToss */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1100000000000000000000FF /* Build configuration list for PBXNativeTarget "PaperToss" */;
+			buildPhases = (
+				6600000000000000000000FF /* Sources */,
+				7700000000000000000000FF /* Frameworks */,
+				8800000000000000000000FF /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PaperToss;
+			productName = PaperToss;
+			productReference = EE00000000000000000000AA /* PaperToss.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AA00000000000000000000AA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					DD00000000000000000000DD = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = FF00000000000000000000FF /* Build configuration list for PBXProject "PaperToss" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = BB00000000000000000000BB;
+			productRefGroup = CC00000000000000000000CC /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DD00000000000000000000DD /* PaperToss */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8800000000000000000000FF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B190000000000000000000AA /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6600000000000000000000FF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B010000000000000000000AA /* AppDelegate.swift in Sources */,
+				B020000000000000000000AA /* GameViewController.swift in Sources */,
+				B030000000000000000000AA /* MenuScene.swift in Sources */,
+				B040000000000000000000AA /* GameScene.swift in Sources */,
+				B050000000000000000000AA /* PaperBallNode.swift in Sources */,
+				B060000000000000000000AA /* TrashCanNode.swift in Sources */,
+				B070000000000000000000AA /* FanNode.swift in Sources */,
+				B080000000000000000000AA /* BackgroundNode.swift in Sources */,
+				B090000000000000000000AA /* WindIndicatorNode.swift in Sources */,
+				B100000000000000000000AA /* Theme.swift in Sources */,
+				B110000000000000000000AA /* PhysicsCategories.swift in Sources */,
+				B120000000000000000000AA /* WindController.swift in Sources */,
+				B130000000000000000000AA /* FlickGestureHandler.swift in Sources */,
+				B140000000000000000000AA /* ScoreKeeper.swift in Sources */,
+				B150000000000000000000AA /* DistanceTier.swift in Sources */,
+				B160000000000000000000AA /* GameTuning.swift in Sources */,
+				B170000000000000000000AA /* SoundManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		2200000000000000000000FF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		3300000000000000000000FF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		4400000000000000000000FF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PaperToss/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mitulshah.papertoss;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		5500000000000000000000FF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PaperToss/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mitulshah.papertoss;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FF00000000000000000000FF /* Build configuration list for PBXProject "PaperToss" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2200000000000000000000FF /* Debug */,
+				3300000000000000000000FF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1100000000000000000000FF /* Build configuration list for PBXNativeTarget "PaperToss" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4400000000000000000000FF /* Debug */,
+				5500000000000000000000FF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AA00000000000000000000AA /* Project object */;
+}
